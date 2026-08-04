@@ -1,0 +1,9 @@
+# This file is used to configure the database connection for the crystals system.
+# The crystals plugin only supports MongoDB as database system.
+
+host: localhost
+port: 27017
+useSrvInsteadOfPort: false
+database: crystals
+username: null
+password: null

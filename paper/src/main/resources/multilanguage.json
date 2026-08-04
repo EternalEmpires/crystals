@@ -1,0 +1,87 @@
+[
+  {
+    "key": "eternalempires.message.crystals.player.set",
+    "description": "Admin message confirming a player's crystal balance has been set to a specific value.",
+    "default": "You set {player}'s crystals to {amount}.",
+    "placeholders": [
+      {
+        "key": "player",
+        "description": "The name of the player whose crystal balance is being set",
+        "example": "Notch"
+      },
+      {
+        "key": "amount",
+        "description": "The new crystal balance being assigned to the player",
+        "example": "10"
+      }
+    ]
+  },
+  {
+    "key": "eternalempires.message.crystals.player.take",
+    "description": "Admin message confirming a specific amount of crystals has been removed from a player.",
+    "default": "You removed {amount} from {player}'s crystals.",
+    "placeholders": [
+      {
+        "key": "player",
+        "description": "The name of the player whose crystal balance is being reduced",
+        "example": "Notch"
+      },
+      {
+        "key": "amount",
+        "description": "The amount of crystals being removed from the player's balance",
+        "example": "10"
+      }
+    ]
+  },
+  {
+    "key": "eternalempires.message.crystals.player.add",
+    "description": "Admin message confirming a specific amount of crystals has been added to a player.",
+    "default": "You added {amount} to {player}'s crystals.",
+    "placeholders": [
+      {
+        "key": "player",
+        "description": "The name of the player whose crystal balance is being increased",
+        "example": "Notch"
+      },
+      {
+        "key": "amount",
+        "description": "The amount of crystals being added to the player's balance",
+        "example": "10"
+      }
+    ]
+  },
+  {
+    "key": "eternalempires.message.crystals.player.lookup",
+    "description": "Admin message displaying the current crystal balance of a specific player.",
+    "default": "{player} currently has {amount} crystals.",
+    "placeholders": [
+      {
+        "key": "player",
+        "description": "The name of the player whose crystal balance is being displayed",
+        "example": "Notch"
+      },
+      {
+        "key": "amount",
+        "description": "The current number of crystals the player has",
+        "example": "10"
+      }
+    ]
+  },
+  {
+    "key": "eternalempires.message.crystals.player.not-enough",
+    "description": "Admin error message shown when a player tries to spend or remove more crystals than they currently possess.",
+    "default": "{player} does not have enough crystals! (Required: {amount})",
+    "placeholders": [
+      {
+        "key": "player",
+        "description": "The name of the player who does not have enough crystals",
+        "example": "Notch"
+      },
+      {
+        "key": "amount",
+        "description": "The number of crystals required for the attempted action",
+        "example": "10"
+      }
+    ]
+  }
+]
