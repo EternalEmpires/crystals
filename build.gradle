@@ -149,8 +149,8 @@ configure(subprojects.findAll { sub -> !ext.publishApiModules.contains(sub.path)
     }
 
     dependencies {
-        implementation 'net.eternalempires:aspect-api:0.1.0-task-mvp.1'
-        aspect 'net.eternalempires:aspect-api:0.1.0-task-mvp.1'
+        implementation 'net.eternalempires:aspect-api:0.1.0'
+        aspect 'net.eternalempires:aspect-api:0.1.0'
     }
 }
 
